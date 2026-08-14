@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finelli Engenharia — Sua casa, do alicerce ao sonho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Questrial&family=Tenor+Sans&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#">
+        <div class="logo">
+          <img src="./images/logo-finelli.png" alt="" srcset="" width="50px">
+          <p>Finelli <span>Engenharia</span></p>
+        </div>
+      </a>
+      <a href="#lotes" class="nav-cta">Falar com um engenheiro</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy" style="padding:56px 0 0;">
+        <span class="eyebrow" style="color:var(--terracotta);">Parnaíba · PI</span>
+        <h1>A casa própria, sem o peso da burocracia. <em>Do alicerce ao seu sonho, cuidamos de tudo.</em></h1>
+        <p class="sub">Projeto, topografia, aprovação na Caixa e toda a papelada do financiamento, nós tocamos. Você só
+          escolhe a cor das paredes.</p>
+        <div class="cta-row">
+          <a href="#calculadora" class="btn btn-primary">Quero simular meu sonho agora</a>
+          <a href="#lotes" class="btn btn-ghost">Falar com um engenheiro</a>
+        </div>
+        <div class="hero-trust">
+          <div><strong>+ 10</strong>obras entregues</div>
+          <div><strong>1</strong>casa em fase de alicerce agora</div>
+          <div><strong>10</strong>lotes exclusivos disponíveis</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="house-card">
+          <svg class="house-svg" viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+            <!-- foundation -->
+            <line x1="60" y1="270" x2="340" y2="270" />
+            <rect x="70" y="255" width="260" height="15" />
+            <!-- walls -->
+            <path d="M90 255 L90 150 L310 150 L310 255" />
+            <!-- roof -->
+            <path d="M70 150 L200 60 L330 150" />
+            <!-- door -->
+            <rect x="180" y="190" width="40" height="65" />
+            <!-- windows -->
+            <rect x="115" y="180" width="35" height="35" />
+            <rect x="250" y="180" width="35" height="35" />
+            <!-- sun/accent -->
+            <circle class="fill-terracotta" cx="345" cy="70" r="16" />
+            <!-- little tree -->
+            <circle class="fill-sage" cx="55" cy="235" r="18" />
+            <line x1="55" y1="253" x2="55" y2="270" />
+          </svg>
+          <p class="house-caption">Fundação primeiro. Sempre.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROBLEMA / SOLUÇÃO -->
+  <section class="section-cream">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Nós entendemos</span>
+        <h2>Sabemos como é frustrante correr atrás de banco</h2>
+        <p>Simulador confuso, entrada que não cabe no bolso, medo de contratar uma obra e ela sair errada. Isso não
+          devia ser assim, e com a gente, não é.</p>
+      </div>
+      <div class="ps-grid">
+        <div class="ps-col ps-problem">
+          <h3>O que você não devia enfrentar sozinho</h3>
+          <ul>
+            <li>Simuladores de banco que assustam antes de explicar</li>
+            <li>Entradas altas demais para quem está começando a vida</li>
+            <li>Medo de uma obra mal feita ou atrasada</li>
+            <li>Papelada, projetos e aprovações em português de cartório</li>
+          </ul>
+        </div>
+        <div class="ps-col ps-solution">
+          <h3>O jeito Finelli de construir</h3>
+          <p class="ps-quote">"Você só escolhe a cor das paredes. A burocracia é por nossa conta."</p>
+          <ul>
+            <li>Negociamos a entrada direto com você, do jeito que cabe na sua realidade</li>
+            <li>Cuidamos de topografia, projetos e aprovação na Caixa</li>
+            <li>Fundação robusta, obra acompanhada de perto, sem sustos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULADORA -->
+  <section class="section-paper" id="calculadora">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Simulador</span>
+        <h2>Descubra o tamanho do seu sonho</h2>
+        <p>Poucos dados, nenhuma letra miúda. Veja uma estimativa do que cabe no seu bolso antes mesmo de falar com a
+          gente.</p>
+      </div>
+      <div class="calc-card">
+        <div class="calc-form">
+          <label>Renda familiar mensal Finelli Engenharia <span class="calc-value" id="rendaLabel">R$
+              4.000</span></label>
+          <input type="range" id="renda" min="1800" max="15000" step="100" value="4000">
+
+          <label>Você já tem um lote?</label>
+          <select id="temLote">
+            <option value="nao">Não, preciso de um lote</option>
+            <option value="sim">Sim, já tenho o meu</option>
+          </select>
+
+          <label>Prazo desejado de financiamento</label>
+          <select id="prazo">
+            <option value="240">20 anos</option>
+            <option value="300">25 anos</option>
+            <option value="360" selected>30 anos</option>
+          </select>
+
+          <button class="btn btn-primary calc-cta" id="calcBtn" type="button">Calcular meu poder de compra</button>
+        </div>
+        <div class="calc-result">
+          <div class="label">Estimativa de imóvel financiável</div>
+          <div class="big" id="resValor">R$ 148.000</div>
+          <div class="row"><span>Parcela estimada (Tabela Price)</span><strong id="resParcela">R$ 1.120</strong></div>
+          <div class="row"><span>Entrada negociada com a gente</span><strong id="resEntrada">a partir de R$
+              8.900</strong></div>
+          <p class="calc-note">Estimativa simplificada com base em regras gerais do SFH e Tabela Price, só para você ter
+            uma direção. O simulador oficial da Caixa costuma pedir uma entrada mais alta, por isso negociamos esse
+            valor direto com você, olhando o custo real da sua obra. Valores finais definidos em conversa com nosso
+            time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILARES -->
+  <section class="section-cream">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Por que somos diferentes</span>
+        <h2>Não vendemos preço baixo. Vendemos casa que dura.</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="var(--terracotta)" stroke-width="2.2">
+            <rect x="8" y="30" width="32" height="8" />
+            <path d="M8 30 L24 12 L40 30" />
+            <line x1="16" y1="30" x2="16" y2="38" />
+            <line x1="24" y1="30" x2="24" y2="38" />
+            <line x1="32" y1="30" x2="32" y2="38" />
+          </svg>
+          <h3>Qualidade que começa na base</h3>
+          <p>Antes da fachada bonita, garantimos uma fundação impecável. Engenharia robusta que protege sua família por
+            gerações, não só até a próxima chuva forte.</p>
+        </div>
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="var(--terracotta)" stroke-width="2.2">
+            <circle cx="24" cy="24" r="16" />
+            <path d="M24 8 L24 24 L34 30" />
+          </svg>
+          <h3>100% personalizada</h3>
+          <p>Fachada, cores, acabamentos: sua casa com a sua cara, sempre respeitando o orçamento que você trouxe pra
+            gente. Nada de projeto engessado.</p>
+        </div>
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="var(--terracotta)" stroke-width="2.2">
+            <rect x="10" y="8" width="28" height="34" rx="2" />
+            <line x1="16" y1="18" x2="32" y2="18" />
+            <line x1="16" y1="25" x2="32" y2="25" />
+            <line x1="16" y1="32" x2="24" y2="32" />
+          </svg>
+          <h3>Burocracia zero</h3>
+          <p>Topografia, projetos, aprovação na Caixa, nós cuidamos de cada carimbo. Você assina o contrato e acompanha
+            sua casa nascer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPORTUNIDADE -->
+  <section class="section-paper" id="lotes">
+    <div class="wrap">
+      <div class="opp">
+        <div class="opp-header">
+          <div>
+            <span class="eyebrow">Oportunidade limitada</span>
+            <h2>Restam 10 lotes com construção em Parnaíba, em um dos loteamentos que mais cresce</h2>
+            <div class="lot-counter"><span class="num">10</span><span class="txt">lotes disponíveis<br>com construção
+                inclusa</span></div>
+            <p>Comprar o terreno é um problema. Encontrar uma construtora de confiança é outro. Normalmente você resolve
+              os dois separados, dois orçamentos, dois contratos, duas chances de dar errado.<br>
+
+              Aqui não. Cada um dos 10 lotes já vem com a Finelli construindo do alicerce à entrega, com preço
+              competitivo pensado pra quem está dando o primeiro passo, não pra quem já tem tudo resolvido.</p>
+
+            <ul class="opp-benefits">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--terracotta)" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg> Terreno + construção em um único processo, com uma única construtora responsável</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--terracotta)" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg> Casas a partir de R$ 165.000,00</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--terracotta)" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg> Financiamento facilitado com a Caixa Econômica Federal</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--terracotta)" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg> Acompanhamento de obra no local, do início à entrega</li>
+            </ul>
+
+            <div class="opp-cta">
+              <a href="#" class="btn btn-primary">Quero garantir meu lote</a>
+              <span class="microcopy">São apenas 10 lotes nesse valor. Fale com a gente antes que acabem.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-img">
+              <img src="./images/casa-1.png" alt="">
+            </div>
+            <div class="timeline-text">
+              <strong>Casa 1 — entregue</strong>
+              <p>Primeira família com as chaves na mão, projeto personalizado do começo ao fim.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-img">
+              <img src="./images/casa-2.png" alt="">
+            </div>
+            <div class="timeline-text">
+              <strong>Casa 2 — entregue</strong>
+              <p>Já construída dentro do próprio loteamento de alto potencial.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-img">
+              <img src="./images/casa-3.png" alt="">
+            </div>
+            <div class="timeline-text">
+              <strong>Casa 3 — entregue</strong>
+              <p>O sonho da Larise e do Daniel virou realidade. Mais uma família começando uma nova fase.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-img">
+              <img src="./images/casa-4.png" alt="">
+            </div>
+            <div class="timeline-text">
+              <strong>Casa 4 — em obra agora</strong>
+              <p>Paredes sendo levantadas neste momento. Acompanhe o passo a passo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section-paper testimonials">
+    <div class="wrap">
+      <div class="center">
+        <h2>Histórias reais de quem confiou na Finelli</h2>
+        <p>Não construímos apenas casas, construímos lares. Veja o que dizem nossos clientes.</p>
+      </div>
+      <div class="testimonials-scroll">
+        <div class="testimonial-card">
+          <div class="t-photo">
+            <img src="./images/casa-1.png" alt="Obra entregue" />
+          </div>
+          <div class="t-content">
+            <p>“A Finelli cuidou de tudo pra gente. O processo foi super transparente e o resultado final ficou além do
+              que esperávamos. A casa dos nossos sonhos agora é real!”</p>
+            <div class="t-author">
+              <strong>Larise e Daniel</strong>
+              <span>Casa térrea com área gourmet</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-photo">
+            <img src="./images/casa-3.png" alt="Obra entregue" />
+          </div>
+          <div class="t-content">
+            <p>“Sempre achei que construir era dor de cabeça, mas a equipe foi incrível. Desde o alicerce até o
+              acabamento, o acompanhamento foi nota 10.”</p>
+            <div class="t-author">
+              <strong>Família Silva</strong>
+              <span>Casa em loteamento fechado</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-photo">
+            <img src="./images/casa-2.png" alt="Obra entregue" />
+          </div>
+          <div class="t-content">
+            <p>“Ter o terreno e a construção no mesmo pacote facilitou demais. Preço justo e entrega no prazo combinado.
+              Recomendo de olhos fechados.”</p>
+            <div class="t-author">
+              <strong>Marcos Costa</strong>
+              <span>Projeto personalizado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRANKLYN -->
+  <section class="section-cream">
+    <div class="wrap">
+      <div class="franklyn">
+        <div class="franklyn-photo">
+          <img src="./images/foto-eng.png" alt="">
+        </div>
+        <div>
+          <span class="role">Engenheiro responsável</span>
+          <h2>Franklyn Brandão</h2>
+          <p>Franklyn acompanha cada obra de perto, da primeira sondagem do solo até a chave na mão da família. Formado
+            em engenharia, ele trata cada fundação como se fosse construir para os próprios pais.</p>
+          <blockquote>"Não constrolo só paredes. Construo o lugar onde uma família vai criar os filhos, comemorar
+            aniversário, envelhecer junto. Isso muda como eu penso cada detalhe."</blockquote>
+          <p>À frente de todos os projetos técnicos e da regularização junto à Caixa Econômica, Franklyn garante que a
+            parte jurídica e estrutural fique tranquila, para você focar só em sonhar com os móveis.</p>
+          <div class="video-note">▶ 01:30 - Vem ver mais nosso dia a dia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-paper">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2>Perguntas que toda família faz</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q">Por que a Tabela Price é melhor pra mim? <span class="plus">+</span></button>
+          <div class="faq-a">
+            <p>Na Tabela Price sua parcela fica fixa do início ao fim do financiamento. Você sabe exatamente quanto vai
+              pagar todo mês, sem sustos, e consegue planejar o orçamento da família com tranquilidade. É por isso que
+              é a preferida aqui em Parnaíba.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Já tenho um lote. Posso usar o financiamento só pra construção? <span
+              class="plus">+</span></button>
+          <div class="faq-a">
+            <p>Sim. Se você já tem o terreno, direcionamos o financiamento inteiro para a construção, incluindo projeto,
+              mão de obra e materiais. Cuidamos da parte de aprovação e regularização junto à Caixa para o seu lote
+              entrar no processo certinho.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Como funciona essa entrada flexível? <span class="plus">+</span></button>
+          <div class="faq-a">
+            <p>O simulador da Caixa costuma pedir uma entrada alta e genérica. Nós sentamos com você, olhamos o custo
+              real da sua obra e negociamos um valor de entrada que caiba na sua realidade, dividido do jeito que
+              funcionar para o seu bolso.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Quanto tempo leva do projeto até a chave na mão? <span class="plus">+</span></button>
+          <div class="faq-a">
+            <p>Varia com o tamanho da casa e a aprovação bancária, mas conduzimos topografia, projetos e aprovação em
+              paralelo para não perder tempo. Você acompanha cada etapa, sem correr atrás de nada sozinho.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Posso personalizar a fachada e os acabamentos? <span class="plus">+</span></button>
+          <div class="faq-a">
+            <p>Totalmente. Cor, fachada e acabamentos são escolhidos com você, sempre respeitando o orçamento combinado,
+              sua casa fica com a sua cara, não com um modelo pronto de catálogo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-cta">
+        <h2>Sua família merece um lar construído com cuidado de verdade. Vamos conversar?</h2>
+        <p>Sem compromisso, sem letra miúda. Só uma conversa sobre o seu sonho.</p>
+        <a href="https://wa.me/5586999998245" class="whatsapp-btn" target="_blank">Falar no WhatsApp agora</a>
+      </div>
+      <div class="foot-bottom">
+        <span>Finelli Engenharia — Parnaíba, PI</span>
+        <span>© 2026 · Construindo lares, não só casas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        document.querySelectorAll('.faq-item').forEach(i => { if (i !== item) i.classList.remove('open'); });
+        item.classList.toggle('open');
+      });
+    });
+
+    const renda = document.getElementById('renda');
+    const rendaLabel = document.getElementById('rendaLabel');
+    renda.addEventListener('input', () => {
+      rendaLabel.textContent = 'R$ ' + Number(renda.value).toLocaleString('pt-BR');
+    });
+
+    document.getElementById('calcBtn').addEventListener('click', () => {
+      const r = Number(renda.value);
+      const prazo = Number(document.getElementById('prazo').value);
+      const temLote = document.getElementById('temLote').value;
+      // simplified illustrative estimate: ~30% of income committed, SAC/Price-like flat approximation
+      const parcela = Math.round(r * 0.28);
+      const taxaMensalAprox = 0.0075; // illustrative only
+      let valorFinanciavel = Math.round(parcela * (1 - Math.pow(1 + taxaMensalAprox, -prazo)) / taxaMensalAprox);
+      if (temLote === 'sim') { valorFinanciavel = Math.round(valorFinanciavel * 1.12); }
+      const entrada = Math.max(6000, Math.round(valorFinanciavel * 0.06));
+      document.getElementById('resValor').textContent = 'R$ ' + valorFinanciavel.toLocaleString('pt-BR');
+      document.getElementById('resParcela').textContent = 'R$ ' + parcela.toLocaleString('pt-BR');
+      document.getElementById('resEntrada').textContent = 'a partir de R$ ' + entrada.toLocaleString('pt-BR');
+    });
+  </script>
+</body>
+
+</html>
